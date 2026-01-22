@@ -32,5 +32,5 @@ I’m seeking entry level or early career roles in software engineering, data en
 
 ## How to Reach Me
 
-- **LinkedIn:** [your LinkedIn link]  
+- **LinkedIn:** [(https://www.linkedin.com/in/sarah-weaver-569160223/)]  
 - **Email:** sweav2002@gmail.com  
